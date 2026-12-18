@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KisanSathi Phase 0 Health API Contract",
+  "endpoint": "GET /api/health",
+  "successResponse": {
+    "type": "object",
+    "required": ["status", "service", "version", "environment", "timestamp"],
+    "properties": {
+      "status": { "const": "ok" },
+      "service": { "type": "string", "example": "kisansathi-api" },
+      "version": { "type": "string", "example": "0.1.0" },
+      "environment": { "type": "string", "example": "development" },
+      "timestamp": { "type": "string", "format": "date-time" }
+    }
+  },
+  "errorResponse": {
+    "type": "object",
+    "required": ["error"],
+    "properties": {
+      "error": {
+        "type": "object",
+        "required": ["code", "message", "status"],
+        "properties": {
+          "code": { "type": "string" },
+          "message": { "type": "string" },
+          "status": { "type": "integer" }
+        }
+      }
+    }
+  }
+}

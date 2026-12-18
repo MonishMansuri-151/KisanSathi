@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Cold-Pressed Neem Oil Spray illustration">
+  <rect width="400" height="240" fill="#F8F9F6"/>
+  <rect x="178" y="24" width="44" height="20" rx="4" fill="#1B5E20"/>
+  <path d="M168 44 L232 44 L244 74 L244 202 Q244 210 236 210 L164 210 Q156 210 156 202 L156 74 Z" fill="#FFFFFF" stroke="#1B5E20" stroke-width="3"/>
+  <rect x="166" y="84" width="68" height="82" rx="6" fill="#E8F5E9"/>
+  <path d="M200 96 C190 112 188 124 200 132 C212 124 210 112 200 96 Z" fill="#2E7D32"/>
+  <text x="200" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1B5E20">NEEM OIL</text>
+  <text x="200" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#1F2933">1 L · Cold-Pressed</text>
+  <text x="200" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#52606D">DEMO Sample</text>
+</svg>

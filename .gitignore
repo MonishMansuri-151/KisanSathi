@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+web/dist/
+web/.vite/
+web/test-results/
+web/playwright-report/
+*.local
+
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Database files (local development)
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

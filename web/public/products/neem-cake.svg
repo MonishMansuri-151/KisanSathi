@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Neem Cake Soil Amendment illustration">
+  <rect width="400" height="240" fill="#F8F9F6"/>
+  <rect x="135" y="34" width="130" height="172" rx="12" fill="#FFFFFF" stroke="#1B5E20" stroke-width="3"/>
+  <rect x="145" y="42" width="110" height="22" rx="4" fill="#E8F5E9"/>
+  <text x="200" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1B5E20">DEMO · ORGANIC</text>
+  <circle cx="200" cy="118" r="34" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+  <path d="M200 94 C184 108 184 132 200 142 C216 132 216 108 200 94 Z" fill="#1B5E20"/>
+  <line x1="200" y1="100" x2="200" y2="140" stroke="#E8F5E9" stroke-width="2"/>
+  <text x="200" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1F2933">NEEM CAKE</text>
+  <text x="200" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#52606D">5 kg · Soil Amendment</text>
+</svg>

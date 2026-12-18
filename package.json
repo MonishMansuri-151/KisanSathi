@@ -1,0 +1,20 @@
+{
+  "name": "kisansathi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "KisanSathi – AI Crop Doctor & Smart Agri Marketplace",
+  "scripts": {
+    "setup:web": "npm --prefix web install",
+    "dev:web": "npm --prefix web run dev",
+    "build:web": "npm --prefix web run build",
+    "preview:web": "npm --prefix web run preview",
+    "typecheck:web": "npm --prefix web run typecheck",
+    "lint:web": "npm --prefix web run lint",
+    "test:web": "npm --prefix web run test",
+    "dev:api": "python -m uvicorn api.index:app --reload --host 127.0.0.1 --port 8000",
+    "test:api": "python -m pytest api/_tests -v",
+    "db:upgrade": "python -m alembic upgrade head",
+    "db:current": "python -m alembic current",
+    "db:downgrade": "python -m alembic downgrade -1"
+  }
+}

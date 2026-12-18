@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Beauveria Bio-Control Powder illustration">
+  <rect width="400" height="240" fill="#F8F9F6"/>
+  <rect x="140" y="34" width="120" height="172" rx="12" fill="#FFFFFF" stroke="#2E7D32" stroke-width="3"/>
+  <rect x="150" y="46" width="100" height="22" rx="4" fill="#E8F5E9"/>
+  <text x="200" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#1B5E20">DEMO · BIOPESTICIDE</text>
+  <circle cx="200" cy="116" r="30" fill="#E8F5E9" stroke="#1B5E20" stroke-width="2"/>
+  <path d="M184 116 H216 M200 100 V132" stroke="#1B5E20" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="200" cy="116" r="8" fill="#2E7D32"/>
+  <text x="200" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1F2933">BEAUVERIA WP</text>
+  <text x="200" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#52606D">500 g · Bio-Control</text>
+</svg>
