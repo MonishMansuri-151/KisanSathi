@@ -1,0 +1,44 @@
+services:
+
+  backend:
+    build:
+      context: .
+      dockerfile: api/Dockerfile
+
+     
+    container_name: kisansathi-backend
+    env_file:
+      - .env
+
+    ports:
+      - 8000:8000
+
+    restart: unless-stopped 
+
+    networks:
+      - kisansathi-network
+
+
+  frontend:
+    build:
+      context: .
+      dockerfile: web/Dockerfile
+
+    container_name: kisansathi-frontend
+
+    ports:
+      - "8080:80"
+
+    depends_on:
+      - backend
+
+    restart: unless-stopped
+
+    networks:
+      - kisansathi-network
+
+networks:
+  kisansathi-network:
+    driver: bridge
+      
+
